@@ -1,0 +1,164 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+html, body {
+    height: 100%;
+    min-height: 100%;
+}
+body{
+    display: flex;
+    flex-direction: column;
+    font-family: "montserrat", sans-serif;
+}
+main{
+    flex-grow: 1;
+}
+.conteiner {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding-left: 15px;
+    padding-right: 15px;
+}
+
+
+/*------------------ доставка ---------------------------------------------------*/
+.delivery {
+    background: #212121;
+    color: #fff;   ;
+}
+.delivery .conteiner {
+     text-align: center;
+    padding-top: 80px;
+    padding-bottom: 69px 
+}
+.delivery h2 {
+    font-size: 30px;
+    text-transform: uppercase;
+    margin-bottom: 23px;
+}
+
+.delivery h2 span {
+    font-weight: normal;
+}
+
+.delivery p {
+    font-size: 21px;
+}
+/*---------------------man women------------------------*/
+.man-women .conteiner {
+    display: flex;
+}
+
+.man, .women {
+    width: 50%;
+    padding-top: 60px;
+    padding-bottom: 58px;
+    padding-left: 35px;
+}
+
+.man-women h2{
+    font-size: 24px;
+    margin-bottom: 25px;
+    text-transform: uppercase;
+}
+ 
+.man-women h2 span {
+    font-weight: normal;
+}
+
+.man-women a {
+    background-color: #D7B399;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 80px;
+    height: 30px;
+    margin-top: 40px;
+}
+
+.man-women a:hover, .man-women a:focus {
+    background: #997a64;
+}
+
+.man-women {
+    background: linear-gradient(90deg, #F9F6F1 0%, #F9F6F1 50%, #F9E0E0 50%, #F9E0E0 100%);
+}
+
+.man {
+    background-image: url(../img/мужик.png);
+    background-repeat: no-repeat;
+    background-position: right bottom;
+}
+.women {
+    background-image: url(../img/женщина.png);
+    background-repeat: no-repeat;
+    background-position: right bottom;
+}
+/*--------------------------new----------------------------------------*/
+.catalog {
+    display: flex;
+    gap: 30px;
+    justify-content: space-between;
+}
+
+.card {
+    border: #D7B399 solid;
+    text-align: center;
+    padding: 22px 25px 22px;
+}
+
+.new button {
+    background: #D7B399;
+    width: 220px;
+    height: 55px;
+    border: none;
+    color: white;
+    text-transform: uppercase;
+    margin-top: 100px;
+}
+.new button:hover{
+    background: #997a64;
+}
+
+.new button:focus{
+    background: #997a64;
+}
+
+.new .conteiner {
+    text-align: center;
+    padding-top: 193px  ;
+    padding-bottom: 107px;
+}
+/*--------------------adaptacziya--------------------*/
+@media (max-width: 1200px) {
+    .catalog {
+        flex-wrap: wrap;
+    }
+    .card {
+        width: 23%;
+    }
+}
+
+@media (max-width: 768px) {
+    .man-women .conteiner {
+        flex-direction: column;
+    }
+    .man, .women {
+        width: 100%;
+    }
+    .man-women {
+        background: linear-gradient(180deg, #F9F6F1 0%, #F9F6F1 50%, #F9E0E0 50%, #F9E0E0 100%);
+    }
+}
+
+@media(max-width:576px) {
+    .card {
+        width: 45%;
+    }
+
+    .card h3{
+        font-size: 12px;
+    }
+}
